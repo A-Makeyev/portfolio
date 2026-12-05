@@ -581,7 +581,7 @@ function captureTheFlag() {
         )
     }
 
-    if (window.innerWidth == 1400 && window.innerHeight == 700) {
+    if (window.innerWidth == 1200 && window.innerHeight == 600) {
         exposed.style.pointerEvents = 'auto'
         exposed.style.fontSize = 'x-large'
         exposed.style.cursor = 'pointer'
